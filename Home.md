@@ -45,7 +45,7 @@ As a normal user, I want to be able to browse hotels in an area at a glance, and
   * Table View Controller
   * View Controller
 * Other Classes
-  * [list any other classes you will need]
+  * A class 'trip' to retrieve information, from the API and store it into the device, such as cost, location, etc.
 
 #### Data models
 * None
