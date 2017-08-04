@@ -58,25 +58,7 @@ As a normal user, I want to be able to browse hotels in an area at a glance, and
 [The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
 #### Week 1
-_planning your app_
-* [goals for the week]
-
-#### Week 2
-_finishing a usable build_
-* [goals for the week, should be finishing a usable app]
-
-#### Week 3
-* [goals for the week]
-
-#### Week 4
-* [goals for the week, should be finishing all core features]
-
-#### Week 5
-_starting the polish_
-* [goals for the week]
-
-#### Week 6
-_submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+_Finishing a Usable Build_
+* 1 week to finish a usable build, ready to demo and showcase.
 
 [Back to top ^](#)
