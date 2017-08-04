@@ -32,7 +32,7 @@ As a normal user, I want to be able to browse hotels in an area at a glance, and
 
 #### Screens
 * Map screen, using Map Kit View. Will display hotels that are within the area that is displayed to the user on the map, with an option to redo the search in the new field if the view field changes. 
-* 
+* Bookmark Screen, which displays only the Hotels that have been bookmarked by the user, to display hotels based on the user's preference, as opposed to other people's.
 
 #### External services
 * https://developers.google.com/hotels/hotel-prices
