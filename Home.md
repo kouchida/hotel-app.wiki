@@ -39,14 +39,16 @@ As a normal user, I want to be able to browse hotels in an area at a glance, and
 
 #### Views, View Controllers, and other Classes
 * Views
-  * [list all views you will need]
+  * Map Kit View
+  * Table View
 * View Controllers
-  * [list all view controllers you will need]
+  * Table View Controller
+  * View Controller
 * Other Classes
   * [list any other classes you will need]
 
 #### Data models
-* [list all Firebase data models your app will need]
+* None
 
 [Back to top ^](#)
 
