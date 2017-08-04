@@ -59,6 +59,6 @@ As a normal user, I want to be able to browse hotels in an area at a glance, and
 
 #### Week 1
 _Finishing a Usable Build_
-* 1 week to finish a usable build, ready to demo and showcase.
+* 1 week to finish a usable build, ready to demo.
 
 [Back to top ^](#)
