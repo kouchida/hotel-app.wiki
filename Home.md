@@ -31,10 +31,11 @@ As a normal user, I want to be able to browse hotels in an area at a glance, and
 ### Technical
 
 #### Screens
-* [list the different screens used in the app]
+* Map screen, using Map Kit View. Will display hotels that are within the area that is displayed to the user on the map, with an option to redo the search in the new field if the view field changes. 
+* 
 
 #### External services
-* [list which APIs or external services will your app use?]
+* https://developers.google.com/hotels/hotel-prices
 
 #### Views, View Controllers, and other Classes
 * Views
