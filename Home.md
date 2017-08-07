@@ -1,4 +1,4 @@
-Welcome to the hotel-app wiki!
+Welcome to the tourmap wiki!
 
 ## Table of Contents
   * [App Design](#app-design)
@@ -16,7 +16,7 @@ Welcome to the hotel-app wiki!
 ### App Design
 
 #### Objective
-The main objective of this app is to create a map kit view which displays all the hotels in a certain area, and displays the price of the hotel, without having to open each Hotel option. 
+The main objective of this app is to create a map kit view which displays information in a certain area, and displays the price of the hotel, without having to open each Hotel option. 
 
 #### Audience
 Anyone who travels and is looking for Hotels, and doesn't want to spend time opening each hotel to look at its price, location and rating.
